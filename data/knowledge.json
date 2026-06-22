@@ -175,13 +175,15 @@
       "id": "concept_rank",
       "nameCn": "秩",
       "nameEn": "Rank",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L0"
     },
     {
       "id": "concept_determinant",
       "nameCn": "行列式",
       "nameEn": "Determinant",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L0"
     },
     {
       "id": "concept_transpose",
@@ -349,7 +351,8 @@
       "id": "concept_gradient_descent",
       "nameCn": "梯度下降",
       "nameEn": "Gradient Descent",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L0"
     },
     {
       "id": "concept_convex_optimization",

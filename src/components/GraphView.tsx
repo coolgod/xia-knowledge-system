@@ -27,7 +27,7 @@ export function GraphView({ selectedTree, onNodeClick }: GraphViewProps) {
     <section className="card flex flex-col p-5 min-h-0">
       <div className="flex justify-between items-start gap-4 mb-4">
         <div>
-          <h2 className="m-0 text-[1.05rem]">Graph</h2>
+          <h2 className="m-0 text-[1.05rem]">2D Graph</h2>
           <p className="mt-1.5 text-[#6a748b] text-sm">
             {selectedNode
               ? `${lang === 'en' ? selectedNode.nameEn : selectedNode.nameCn} — ${subtreeNodes.length} nodes`

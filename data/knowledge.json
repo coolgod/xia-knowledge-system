@@ -58,21 +58,21 @@
       "nameCn": "偏导数",
       "nameEn": "Partial Derivative",
       "type": "concept",
-      "familiarity": "L1"
+      "familiarity": "L2"
     },
     {
       "id": "concept_chain_rule",
       "nameCn": "复合导数（链式法则）",
       "nameEn": "Chain Rule",
       "type": "concept",
-      "familiarity": "L1"
+      "familiarity": "L2"
     },
     {
       "id": "concept_gradient_vector",
       "nameCn": "梯度向量",
       "nameEn": "Gradient Vector",
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "concept_convex_concave_functions",
@@ -467,7 +467,7 @@
       "nameCn": "信号量",
       "nameEn": "Semaphore",
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "concept_shell_programming",
@@ -517,7 +517,7 @@
       "nameCn": "范式",
       "nameEn": "Normal Forms",
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "concept_nosql",
@@ -542,14 +542,8 @@
       "id": "concept_index",
       "nameCn": "索引",
       "nameEn": "Index",
-      "keywordsEn": [
-        "B+ Tree"
-      ],
-      "keywordsCn": [
-        "B+ 树"
-      ],
       "type": "concept",
-      "familiarity": "L1"
+      "familiarity": "L2"
     },
     {
       "id": "concept_transaction",
@@ -569,7 +563,8 @@
       "id": "concept_sharding",
       "nameCn": "分片",
       "nameEn": "Sharding",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L1"
     },
     {
       "id": "concept_time_series_database",
@@ -582,26 +577,14 @@
       "nameCn": "联机分析处理",
       "nameEn": "OLAP",
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "concept_storage",
       "nameCn": "存储",
       "nameEn": "Storage",
-      "keywordsEn": [
-        "Row-Oriented",
-        "Column-Oriented",
-        "SSTable",
-        "LSM Tree"
-      ],
-      "keywordsCn": [
-        "行存储",
-        "列存储",
-        "SSTable",
-        "LSM 树"
-      ],
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "subdomain_compiler_theory",
@@ -613,7 +596,8 @@
       "id": "concept_context_free_grammar",
       "nameCn": "上下文无关文法",
       "nameEn": "Context-Free Grammar",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L0"
     },
     {
       "id": "concept_abstract_syntax_tree",
@@ -800,7 +784,8 @@
       "id": "concept_concurrency",
       "nameCn": "并发",
       "nameEn": "Concurrency",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L1"
     },
     {
       "id": "concept_lambda",
@@ -928,9 +913,10 @@
     },
     {
       "id": "concept_design_pattern",
-      "nameCn": "设计模式",
-      "nameEn": "Design Pattern",
-      "type": "concept"
+      "nameCn": "设计模式基础",
+      "nameEn": "Design Pattern Fundamentals",
+      "type": "concept",
+      "familiarity": "L1"
     },
     {
       "id": "domain_frontend_development",
@@ -1189,7 +1175,8 @@
       "id": "concept_redis",
       "nameCn": "Redis",
       "nameEn": "Redis",
-      "type": "concept"
+      "type": "concept",
+      "familiarity": "L1"
     },
     {
       "id": "concept_solr",
@@ -1321,7 +1308,7 @@
       "nameCn": "倒排索引",
       "nameEn": "Inverted Index",
       "type": "concept",
-      "familiarity": "L0"
+      "familiarity": "L1"
     },
     {
       "id": "concept_mapreduce",
@@ -1398,6 +1385,378 @@
       "nameCn": "强化学习",
       "nameEn": "Reinforcement Learning",
       "type": "subdomain"
+    },
+    {
+      "id": "topic_data_models",
+      "nameCn": "数据模型",
+      "nameEn": "Data Models",
+      "type": "topic"
+    },
+    {
+      "id": "topic_storage_indexing",
+      "nameCn": "存储与索引",
+      "nameEn": "Storage & Indexing",
+      "type": "topic"
+    },
+    {
+      "id": "concept_row_column_storage",
+      "nameCn": "行存储与列存储",
+      "nameEn": "Row-Oriented / Column-Oriented Storage",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_lsm_tree",
+      "nameCn": "LSM 树",
+      "nameEn": "LSM Tree",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_sstable",
+      "nameCn": "有序字符串表",
+      "nameEn": "SSTable",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_write_ahead_log",
+      "nameCn": "预写式日志",
+      "nameEn": "Write-Ahead Log (WAL)",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_b_tree",
+      "nameCn": "B 树与 B+ 树",
+      "nameEn": "B-Tree / B+ Tree",
+      "type": "concept",
+      "familiarity": "L2"
+    },
+    {
+      "id": "concept_bloom_filter",
+      "nameCn": "布隆过滤器",
+      "nameEn": "Bloom Filter",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_transactions_consistency",
+      "nameCn": "事务与一致性",
+      "nameEn": "Transactions & Consistency",
+      "type": "topic"
+    },
+    {
+      "id": "topic_data_partitioning",
+      "nameCn": "数据分区",
+      "nameEn": "Data Partitioning",
+      "type": "topic"
+    },
+    {
+      "id": "topic_analytical_processing",
+      "nameCn": "分析型处理",
+      "nameEn": "Analytical Processing",
+      "type": "topic"
+    },
+    {
+      "id": "concept_oltp",
+      "nameCn": "联机事务处理",
+      "nameEn": "OLTP",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_etl_elt",
+      "nameCn": "数据抽取、转换与加载",
+      "nameEn": "ETL / ELT",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_replication",
+      "nameCn": "数据复制",
+      "nameEn": "Replication",
+      "type": "topic"
+    },
+    {
+      "id": "concept_single_leader_replication",
+      "nameCn": "单主复制",
+      "nameEn": "Single-Leader Replication",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_multi_leader_replication",
+      "nameCn": "多主复制",
+      "nameEn": "Multi-Leader Replication",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_leaderless_replication",
+      "nameCn": "无主复制",
+      "nameEn": "Leaderless Replication",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_replication_lag",
+      "nameCn": "复制延迟",
+      "nameEn": "Replication Lag",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_replica_consistency",
+      "nameCn": "副本一致性",
+      "nameEn": "Replica Consistency",
+      "type": "topic"
+    },
+    {
+      "id": "concept_quorum",
+      "nameCn": "法定人数",
+      "nameEn": "Quorum",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_sloppy_quorum",
+      "nameCn": "宽松法定人数",
+      "nameEn": "Sloppy Quorum",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_eventual_consistency",
+      "nameCn": "最终一致性",
+      "nameEn": "Eventual Consistency",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_logical_clocks",
+      "nameCn": "逻辑时钟",
+      "nameEn": "Logical Clocks",
+      "type": "topic"
+    },
+    {
+      "id": "concept_lamport_clock",
+      "nameCn": "Lamport 时钟",
+      "nameEn": "Lamport Clock",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_vector_clock",
+      "nameCn": "向量时钟",
+      "nameEn": "Vector Clock",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_replica_synchronization",
+      "nameCn": "副本同步",
+      "nameEn": "Replica Synchronization",
+      "type": "topic"
+    },
+    {
+      "id": "concept_merkle_tree",
+      "nameCn": "默克尔树",
+      "nameEn": "Merkle Tree",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_read_repair",
+      "nameCn": "读修复",
+      "nameEn": "Read Repair",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_anti_entropy",
+      "nameCn": "反熵",
+      "nameEn": "Anti-Entropy",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_consensus_algorithms",
+      "nameCn": "共识算法",
+      "nameEn": "Consensus Algorithms",
+      "type": "topic"
+    },
+    {
+      "id": "topic_distributed_transactions",
+      "nameCn": "分布式事务",
+      "nameEn": "Distributed Transactions",
+      "type": "topic"
+    },
+    {
+      "id": "topic_design_patterns",
+      "nameCn": "设计模式",
+      "nameEn": "Design Patterns",
+      "type": "topic"
+    },
+    {
+      "id": "concept_combinator_pattern",
+      "nameCn": "组合子模式",
+      "nameEn": "Combinator Pattern",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_decorator_pattern",
+      "nameCn": "装饰器模式",
+      "nameEn": "Decorator Pattern",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_composite_pattern",
+      "nameCn": "组合模式",
+      "nameEn": "Composite Pattern",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_tensor_operations",
+      "nameCn": "张量运算",
+      "nameEn": "Tensor Operations",
+      "type": "topic"
+    },
+    {
+      "id": "concept_tensor",
+      "nameCn": "张量",
+      "nameEn": "Tensor",
+      "type": "concept",
+      "familiarity": "L0"
+    },
+    {
+      "id": "topic_model_training",
+      "nameCn": "模型训练",
+      "nameEn": "Model Training",
+      "type": "topic"
+    },
+    {
+      "id": "concept_loss_cost_function",
+      "nameCn": "损失函数与代价函数",
+      "nameEn": "Loss Function & Cost Function",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_neural_network_fundamentals",
+      "nameCn": "神经网络基础",
+      "nameEn": "Neural Network Fundamentals",
+      "type": "topic"
+    },
+    {
+      "id": "concept_neurons_activation_functions",
+      "nameCn": "神经元与激活函数",
+      "nameEn": "Neurons & Activation Functions",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_sigmoid",
+      "nameCn": "Sigmoid 函数",
+      "nameEn": "Sigmoid",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_forward_propagation",
+      "nameCn": "前向传播",
+      "nameEn": "Forward Propagation",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_backpropagation",
+      "nameCn": "反向传播",
+      "nameEn": "Backpropagation",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_automatic_differentiation",
+      "nameCn": "自动求导",
+      "nameEn": "Automatic Differentiation",
+      "type": "topic"
+    },
+    {
+      "id": "concept_automatic_differentiation",
+      "nameCn": "自动微分",
+      "nameEn": "Automatic Differentiation",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_network_architectures",
+      "nameCn": "网络架构",
+      "nameEn": "Network Architectures",
+      "type": "topic"
+    },
+    {
+      "id": "concept_cnn",
+      "nameCn": "卷积神经网络",
+      "nameEn": "Convolutional Neural Network (CNN)",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_transformer",
+      "nameCn": "Transformer",
+      "nameEn": "Transformer",
+      "type": "concept",
+      "familiarity": "L0"
+    },
+    {
+      "id": "topic_layers_operators",
+      "nameCn": "网络层与算子",
+      "nameEn": "Layers & Operators",
+      "type": "topic"
+    },
+    {
+      "id": "concept_convolution",
+      "nameCn": "卷积",
+      "nameEn": "Convolution",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "concept_pooling",
+      "nameCn": "池化",
+      "nameEn": "Pooling",
+      "type": "concept",
+      "familiarity": "L1"
+    },
+    {
+      "id": "topic_generative_models",
+      "nameCn": "生成模型",
+      "nameEn": "Generative Models",
+      "type": "topic"
+    },
+    {
+      "id": "concept_diffusion_model",
+      "nameCn": "扩散模型",
+      "nameEn": "Diffusion Model",
+      "type": "concept",
+      "familiarity": "L0"
+    },
+    {
+      "id": "topic_text_representation",
+      "nameCn": "文本表示",
+      "nameEn": "Text Representation",
+      "type": "topic"
+    },
+    {
+      "id": "concept_word_embedding",
+      "nameCn": "词嵌入",
+      "nameEn": "Word Embedding",
+      "type": "concept",
+      "familiarity": "L1"
     }
   ],
   "edges": [
@@ -1752,51 +2111,6 @@
       "relation": "contains"
     },
     {
-      "from": "subdomain_databases",
-      "to": "concept_normal_forms",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_nosql",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_index",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_transaction",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_cap_vs_acid",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_sharding",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_time_series_database",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_olap",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_databases",
-      "to": "concept_storage",
-      "relation": "contains"
-    },
-    {
       "from": "domain_cs_fundamentals",
       "to": "subdomain_compiler_theory",
       "relation": "contains"
@@ -1849,26 +2163,6 @@
     {
       "from": "domain_cs_fundamentals",
       "to": "subdomain_distributed_computing",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_distributed_computing",
-      "to": "concept_paxos",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_distributed_computing",
-      "to": "concept_raft",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_distributed_computing",
-      "to": "concept_two_phase_commit",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_distributed_computing",
-      "to": "concept_three_phase_commit",
       "relation": "contains"
     },
     {
@@ -2034,11 +2328,6 @@
     {
       "from": "subdomain_pl_miscellaneous",
       "to": "concept_regex",
-      "relation": "contains"
-    },
-    {
-      "from": "subdomain_pl_miscellaneous",
-      "to": "concept_design_pattern",
       "relation": "contains"
     },
     {
@@ -2379,6 +2668,356 @@
     {
       "from": "subdomain_calculus",
       "to": "topic_calculus_basic_concepts",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_databases",
+      "to": "topic_data_models",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_data_models",
+      "to": "concept_normal_forms",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_data_models",
+      "to": "concept_nosql",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_data_models",
+      "to": "concept_time_series_database",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_databases",
+      "to": "topic_storage_indexing",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_storage",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_row_column_storage",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_lsm_tree",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_sstable",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_write_ahead_log",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_index",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_b_tree",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_storage_indexing",
+      "to": "concept_bloom_filter",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_databases",
+      "to": "topic_transactions_consistency",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_transactions_consistency",
+      "to": "concept_transaction",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_transactions_consistency",
+      "to": "concept_cap_vs_acid",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_databases",
+      "to": "topic_data_partitioning",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_data_partitioning",
+      "to": "concept_sharding",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_databases",
+      "to": "topic_analytical_processing",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_analytical_processing",
+      "to": "concept_olap",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_analytical_processing",
+      "to": "concept_oltp",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_analytical_processing",
+      "to": "concept_etl_elt",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_replication",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replication",
+      "to": "concept_single_leader_replication",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replication",
+      "to": "concept_multi_leader_replication",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replication",
+      "to": "concept_leaderless_replication",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replication",
+      "to": "concept_replication_lag",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_replica_consistency",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_consistency",
+      "to": "concept_quorum",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_consistency",
+      "to": "concept_sloppy_quorum",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_consistency",
+      "to": "concept_eventual_consistency",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_logical_clocks",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_logical_clocks",
+      "to": "concept_lamport_clock",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_logical_clocks",
+      "to": "concept_vector_clock",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_replica_synchronization",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_synchronization",
+      "to": "concept_merkle_tree",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_synchronization",
+      "to": "concept_read_repair",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_replica_synchronization",
+      "to": "concept_anti_entropy",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_consensus_algorithms",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_consensus_algorithms",
+      "to": "concept_paxos",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_consensus_algorithms",
+      "to": "concept_raft",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_distributed_computing",
+      "to": "topic_distributed_transactions",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_distributed_transactions",
+      "to": "concept_two_phase_commit",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_distributed_transactions",
+      "to": "concept_three_phase_commit",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_pl_miscellaneous",
+      "to": "topic_design_patterns",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_design_patterns",
+      "to": "concept_design_pattern",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_design_patterns",
+      "to": "concept_combinator_pattern",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_design_patterns",
+      "to": "concept_decorator_pattern",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_design_patterns",
+      "to": "concept_composite_pattern",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_math_foundations",
+      "to": "topic_tensor_operations",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_tensor_operations",
+      "to": "concept_tensor",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_ml_fundamentals",
+      "to": "topic_model_training",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_model_training",
+      "to": "concept_loss_cost_function",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_deep_learning",
+      "to": "topic_neural_network_fundamentals",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_neural_network_fundamentals",
+      "to": "concept_neurons_activation_functions",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_neural_network_fundamentals",
+      "to": "concept_sigmoid",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_neural_network_fundamentals",
+      "to": "concept_forward_propagation",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_neural_network_fundamentals",
+      "to": "concept_backpropagation",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_deep_learning",
+      "to": "topic_automatic_differentiation",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_automatic_differentiation",
+      "to": "concept_automatic_differentiation",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_deep_learning",
+      "to": "topic_network_architectures",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_network_architectures",
+      "to": "concept_cnn",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_network_architectures",
+      "to": "concept_transformer",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_deep_learning",
+      "to": "topic_layers_operators",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_layers_operators",
+      "to": "concept_convolution",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_layers_operators",
+      "to": "concept_pooling",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_deep_learning",
+      "to": "topic_generative_models",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_generative_models",
+      "to": "concept_diffusion_model",
+      "relation": "contains"
+    },
+    {
+      "from": "subdomain_nlp",
+      "to": "topic_text_representation",
+      "relation": "contains"
+    },
+    {
+      "from": "topic_text_representation",
+      "to": "concept_word_embedding",
       "relation": "contains"
     }
   ]
